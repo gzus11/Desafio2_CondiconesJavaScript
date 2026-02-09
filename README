@@ -1,0 +1,26 @@
+# Desafío: Condiciones en JavaScript
+
+Este proyecto consiste en tres ejercicios prácticos para aplicar conocimientos de **HTML, CSS y JavaScript**
+
+## Ejercicios incluidos
+
+### 1. Borde Interactivo
+- Se muestra una imagen que, al ser clickeada, añade un borde rojo de `2px`.
+- Si se vuelve a hacer click, el borde desaparece.
+
+### 2. Contador de Stickers
+- El usuario puede elegir cantidades de tres stickers diferentes.
+- Al presionar el botón "Verificar", el programa suma las cantidades.
+- Si la suma es mayor a 10, muestra un mensaje de advertencia.
+
+### 3. Verificador de Password
+- Tres selectores con números del 1 al 9.
+- El sistema valida dos combinaciones específicas:
+  - `911` -> "password 1 correcto"
+  - `714` -> "password 2 es correcto"
+- Cualquier otra combinación muestra "password incorrecto".
+
+## Tecnologías utilizadas
+* **HTML5:** Estructura de la página.
+* **CSS3:** Diseño básico y alineación a la izquierda.
+* **JavaScript:** Lógica de condiciones y eventos de click.

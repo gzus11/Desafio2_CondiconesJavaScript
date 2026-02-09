@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Desafío Simple</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <h3>1. Click para borde</h3>
+    <img id="imagen1" src="./assets/img/ImagenGeneral.jpg" width="200">
+
+    <hr>
+
+    <h3>2. Stickers (Máximo 10)</h3>
+    <div class="contenedor-stickers">
+            <div class="tarjeta-sticker">
+                <img src="./assets/img/stickers1.png" alt="Sticker 1">
+                <br><input type="number" id="cantidad1" value="0">
+            </div>
+            <div class="tarjeta-sticker">
+                <img src="./assets/img/stickers2.png" alt="Sticker 2">
+                <br><input type="number" id="cantidad2" value="0">
+            </div>
+            <div class="tarjeta-sticker">
+                <img src="./assets/img/stickers3.png" alt="Sticker 3">
+                <br><input type="number" id="cantidad3" value="0">
+            </div>
+        </div>
+    <button id="boton-stickers">Verificar</button>
+    <p id="resultado-stickers"></p>
+
+    <hr>
+
+    <h3>3. Ingresa el Password</h3>
+    <select id="digito1"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select>
+    <select id="digito2"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select>
+    <select id="digito3"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select>
+    <button id="boton-password">Ingresar</button>
+    <p id="resultado-password"></p>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

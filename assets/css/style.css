@@ -1,0 +1,40 @@
+/* Espaciado simple para que se vea ordenado */
+body {
+    padding: 30px;
+    line-height: 2;
+}
+
+/* Estilo inicial de la imagen */
+#imagen1 {
+    cursor: pointer;
+    border: 0px solid red; /* Empezamos con borde cero */
+}
+
+/* Estilo para los inputs de stickers */
+input {
+    width: 40px;
+    margin-right: 10px;
+}
+
+/* Estilo para los stickers del punto 2 */
+.contenedor-stickers {
+    display: flex; /* Pone los bloques uno al lado del otro */
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.bloque-sticker {
+    display: flex;
+    flex-direction: column; /* Esto obliga al input a ir DEBAJO de la imagen */
+    align-items: flex-start; /* Alinea imagen e input a la izquierda del bloque */
+}
+
+.bloque-sticker img {
+    border-radius: 5px;
+    object-fit: contain;
+}
+
+.bloque-sticker input {
+    width: 50px;
+    margin-top: 10px; /* Espacio entre imagen e input */
+}
